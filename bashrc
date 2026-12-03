@@ -37,7 +37,7 @@ lxcattach() {
 lxccp() {
 	INSRC=$1
 	IFS="/" read -r CONTAINER SRCPATH <<< $INSRC
-	SRC=$HOME/.local/share/lxc/$CONTAINER/rootfs/home/ubuntu/$SRCPATH
+	SRC=/var/lib/lxc_unpriv/$USER/$CONTAINER/rootfs/home/ubuntu/$SRCPATH
 	sudo cp -r $SRC .
 	sudo chown -R $USER $(basename $SRCPATH)
 }
