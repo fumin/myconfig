@@ -1,16 +1,18 @@
+! Google search left side panel
+google.com##.X1pLC
 ! Google AI Overview in search results
 google.com##.hdzaWe
 google.com##.f0FBcf
 
 ! Google maps suggestions
-www.google.com###assistive-chips
+google.com###assistive-chips
 # Google maps weather reminder
-www.google.com###passive-assist
+google.com###passive-assist
 ! Google maps earthquakes
-www.google.com##.Hk4XGb.Z1WTsf
-www.google.com##.Hk4XGb.D1LMTd
+google.com##.Hk4XGb.Z1WTsf
+google.com##.Hk4XGb.D1LMTd
 ! Google maps restaurant hotel suggestions
-www.google.com##.tBgtgb
+google.com##.tBgtgb
 
 ! gmail upgrade button
 mail.google.com##[data-pep-id="global-pep-gmail"]
@@ -19,6 +21,17 @@ mail.google.com##[jscontroller="xdV2Hc"]
 mail.google.com##[jscontroller="EdTKdf"]
 ! gmail Studio button
 mail.google.com##[aria-label="Studio"]
+
+! Google calendar upgrade button
+google.com##.nn5oJc
+
+! Apr 30, 2025 https://drive.google.com
+drive.google.com##.De8rPe
+drive.google.com##.HRPElf
+
+! Apr 30, 2025 https://docs.google.com
+docs.google.com##.FormulaBarContainerGeminiSummarizeButton
+docs.google.com##.waffle-griddy-suggestions-bubble-container
 
 ! Dec 23, 2024 https://github.com
 github.com##.copilotPreview__container
@@ -34,14 +47,6 @@ colab.research.google.com##colab-agent-promo-banner
 
 ! Mar 26, 2025 https://www.elliottwavetrader.net
 www.elliottwavetrader.net###TopNav
-
-! Apr 30, 2025 https://drive.google.com
-drive.google.com##.De8rPe
-drive.google.com##.HRPElf
-
-! Apr 30, 2025 https://docs.google.com
-docs.google.com##.FormulaBarContainerGeminiSummarizeButton
-docs.google.com##.waffle-griddy-suggestions-bubble-container
 
 mobile01.com##.ad_headline
 

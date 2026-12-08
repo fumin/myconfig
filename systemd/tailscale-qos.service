@@ -1,0 +1,13 @@
+[Unit]
+Description=Tailscale high priority traffic shaping
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/sbin/tc qdisc replace dev enp98s0 root cake bandwidth 2700kbit diffserv4 nat dual-srchost
+ExecStop=-/usr/sbin/tc qdisc del dev enp98s0 root
+
+[Install]
+WantedBy=multi-user.target

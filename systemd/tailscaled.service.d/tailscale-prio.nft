@@ -1,0 +1,18 @@
+table inet tailscale_prio
+delete table inet tailscale_prio
+
+table inet tailscale_prio {
+  # s0's own tailscaled -> EF (CAKE Voice tin)
+  chain out_mangle {
+    type filter hook output priority mangle; policy accept;
+    socket cgroupv2 level 2 "tailscale.slice/tailscaled.service" ip  dscp set ef
+    socket cgroupv2 level 2 "tailscale.slice/tailscaled.service" ip6 dscp set ef
+  }
+
+  # Traffic from tenant containers -> CS1 (CAKE Bulk tin)
+  chain fwd_mangle {
+    type filter hook forward priority mangle; policy accept;
+    iifname "lxcbr0" ip  dscp set cs1
+    iifname "lxcbr0" ip6 dscp set cs1
+  }
+}

@@ -31,6 +31,7 @@ profile lxc-myprofile flags=(attach_disconnected,mediate_deleted) {
   pivot_root /run/user{,/**},
   # For gVisor:
   mount options=(ro,remount,bind,nosuid,relatime),
+  mount options=(ro,remount,bind,nosuid,nodev,relatime),
   mount options=(ro,remount,bind,nosuid,nodev,strictatime),
   pivot_root /proc/fs{,/**},
   pivot_root /tmp{,/**},
